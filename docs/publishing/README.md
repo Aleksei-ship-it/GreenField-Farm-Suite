@@ -27,13 +27,14 @@
 Все три архива уже загружены в GitHub Release:  
 https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/tag/v1.0.0
 
-## Порядок публикации
+## Статус публикации
 
-1. Nexus: Ledger, затем Farm Assistant. Включить Donation Points, вставить Boosty-ссылку.
-2. CurseForge: те же два мода, та же ссылка на поддержку.
-3. Boosty: создать страницу по адресу из `BOOSTY-PAGE.md`, выставить уровни.
-4. GitHub: готово — репозиторий, Release v1.0.0 с архивами, `FUNDING.yml` и кнопка Sponsor → Boosty.
-5. Анонс в Telegram/VK со скриншотами.
+- [x] GitHub: репозиторий, Release v1.0.0 с архивами, `FUNDING.yml` и кнопка Sponsor → Boosty.
+- [x] Boosty: страница https://boosty.to/jopababki03 и три уровня подписки (100/300/700 ₽).
+- [x] CurseForge: проекты #1838951 (Ledger) и #1838962 (Farm Assistant), файлы загружены, ожидают модерации.
+- [ ] Nexus: страницы ещё не созданы — нужен логин в браузере; затем включить Donation Points и вставить Boosty-ссылку.
+- [ ] Проверить игровые скриншоты вручную и отобрать лучшие.
+- [ ] Анонс в Telegram/VK со скриншотами.
 
 ## Важно
 

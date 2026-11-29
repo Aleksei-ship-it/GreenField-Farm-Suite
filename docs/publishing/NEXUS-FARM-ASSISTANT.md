@@ -58,7 +58,7 @@
 
 ### Поддержать разработку
 
-Мод бесплатный. Если он экономит вам нервы: **https://boosty.to/greenfield-farm-suite**
+Мод бесплатный. Если он экономит вам нервы: **https://boosty.to/jopababki03**
 
 ---
 
@@ -101,6 +101,6 @@ Edit `config.json` to toggle the briefing, watering reminder, energy threshold a
 
 ### Support
 
-Free mod. If it helps: **https://boosty.to/greenfield-farm-suite**
+Free mod. If it helps: **https://boosty.to/jopababki03**
 
 Please enable Donation Points for this mod too.

@@ -63,7 +63,7 @@
 
 ### Поддержать разработку
 
-Если мод полезен — можно поддержать автора: **https://boosty.to/greenfield-farm-suite**  
+Если мод полезен — можно поддержать автора: **https://boosty.to/jopababki03**  
 Сам мод всегда бесплатный.
 
 ---
@@ -115,6 +115,6 @@ Edit `config.json`: toggle key, day window, scale, daily/season goals, section v
 
 ### Support
 
-The mod is free. If you enjoy it: **https://boosty.to/greenfield-farm-suite**
+The mod is free. If you enjoy it: **https://boosty.to/jopababki03**
 
 Please enable Donation Points for this mod — it helps without costing anything to players.

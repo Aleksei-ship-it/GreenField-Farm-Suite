@@ -2,7 +2,7 @@
 
 ## Адрес
 
-**https://boosty.to/greenfield-farm-suite**
+**https://boosty.to/jopababki03**
 
 Слаг проверен: свободен. Если при регистрации окажется занят, возьмите ближайший свободный и обновите `docs/MONETIZATION.md`, `.github/FUNDING.yml` и оба описания модов.
 
