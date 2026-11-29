@@ -1,0 +1,11 @@
+{
+  "Name": "Farm Assistant — Morning Briefing",
+  "Author": "GreenField",
+  "Version": "1.0.0",
+  "Description": "A calm read-only farm assistant: morning briefing, weather reminders, low-energy warning, and a farm.status console command.",
+  "UniqueID": "GreenField.FarmAssistant",
+  "EntryDll": "GreenField.FarmAssistant.dll",
+  "MinimumApiVersion": "4.0.0",
+  "MinimumGameVersion": "1.6.0",
+  "UpdateKeys": []
+}
