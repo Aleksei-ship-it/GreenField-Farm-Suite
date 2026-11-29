@@ -20,9 +20,9 @@
 - консольная команда `ledger.report [days]` для сводки без открытия интерфейса;
 - английская и русская локализация из коробки.
 
-![Ledger — финансовый дашборд в игре](docs/publishing/assets/screenshots/in-game-ledger-a.png)
+Промо-обложка мода (не игровой скриншот):
 
-![Ledger — график прибыли и цели](docs/publishing/assets/screenshots/in-game-ledger-b.png)
+![Ledger — промо-обложка](docs/publishing/assets/ledger-banner.png)
 
 **Скачать:** [ZIP из Release v1.0.0](https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/download/v1.0.0/Ledger-Farm-Finance-Dashboard-1.0.0-ready.zip) · [Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/56170) · CurseForge #1838951 (ожидает модерации)
 
