@@ -13,8 +13,8 @@
 - `assets/` — промо-обложки (не скриншоты!) для превью страниц:
   - `assets/ledger-banner.png` — обложка Ledger;
   - `assets/farm-assistant-banner.png` — обложка Farm Assistant;
-  - `assets/screenshots/` — автоматические игровые захваты, требуют ручного отбора;
-  - `assets/cf/` — изображения ≤849 px для описаний CurseForge;
+  - `assets/screenshots/` — папка для новых кадров; прежние захваты удалены, потому что содержали личную переписку;
+  - `assets/cf/` — изображения ≤849 px для описаний CurseForge (прежние файлы с перепиской удалены);
   - `assets/nexus/` — заголовки 1300×372 для страниц Nexus.
 
 ## Архивы

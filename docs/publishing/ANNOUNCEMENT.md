@@ -1,6 +1,6 @@
 # Анонс GreenField Farm Suite
 
-Готовые тексты для Telegram-канала и VK-группы. Скриншоты — из `assets/screenshots/` и `assets/cf/`.
+Готовые тексты для Telegram-канала и VK-группы. Для постов использовать только промо-обложки `assets/ledger-banner.png` и `assets/farm-assistant-banner.png`.
 
 ## Telegram — коротко
 
@@ -49,6 +49,6 @@ CurseForge: [Ledger #1838951](https://www.curseforge.com/stardewvalley/mods/1838
 
 ## Перед публикацией
 
-- [ ] Выбрать 1–2 лучших скриншота из `assets/screenshots/`.
 - [ ] Прикрепить обложку `assets/ledger-banner.png` или `assets/farm-assistant-banner.png`.
+- [ ] Игровые скриншоты добавлять только после ручной проверки: на кадрах не должно быть переписок и личных данных.
 - [ ] Указать целевой чат/группу и отправить текст.
