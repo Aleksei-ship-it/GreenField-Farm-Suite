@@ -1,0 +1,7 @@
+{
+  "ShowMorningBriefing": true,
+  "WateringReminder": true,
+  "LowEnergyWarning": true,
+  "LowEnergyThreshold": 0.2,
+  "WarningTime": 1900
+}
