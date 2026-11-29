@@ -1,0 +1,20 @@
+{
+  "season.0": "Весна",
+  "season.1": "Лето",
+  "season.2": "Осень",
+  "season.3": "Зима",
+  "weather.sun": "Ясно",
+  "weather.rain": "Дождь",
+  "weather.storm": "Гроза",
+  "weather.snow": "Снег",
+  "weather.wedding": "Свадьба",
+  "weather.unknown": "Неизвестно",
+  "briefing.date": "{0} {1}, Год {2}",
+  "briefing.weather": "Завтра: {0}",
+  "briefing.wallet": "Кошелёк: {0}g",
+  "briefing.energy": "Энергия: {0}/{1}",
+  "briefing.water": "Напоминание: сегодня полей посевы.",
+  "briefing.shipping": "В почтовом ящике: {0} стек(ов) товаров.",
+  "energy.warning": "Помощник фермы: энергия почти кончилась — пора завершать дела.",
+  "command.noSave": "Сначала загрузите сохранение."
+}
