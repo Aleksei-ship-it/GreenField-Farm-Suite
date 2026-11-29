@@ -66,13 +66,6 @@ Read-only помощник фермы, который ничего не меня
 - Полные описания: [`mods/stardew-ledger/README.md`](mods/stardew-ledger/README.md), [`mods/stardew-farm-assistant/README.md`](mods/stardew-farm-assistant/README.md)
 - RU/EN тексты для страниц площадок и Boosty: [`docs/publishing/`](docs/publishing/)
 
-## Документация
-
-- [`docs/LEGAL-RF.md`](docs/LEGAL-RF.md) — ст. 272/273 УК РФ, границы легальных модов;
-- [`docs/MONETIZATION.md`](docs/MONETIZATION.md) — Boosty, НПД, площадки;
-- [`docs/SELF-EMPLOYED-CHECKLIST.md`](docs/SELF-EMPLOYED-CHECKLIST.md) — НПД по шагам;
-- [`docs/GAME-COMPARISON.md`](docs/GAME-COMPARISON.md), [`docs/TARGET-GAMES.md`](docs/TARGET-GAMES.md) — выбор игр.
-
 ## Разработчикам
 
 ```powershell
