@@ -9,6 +9,7 @@
 - `CURSEFORGE.md` — тексты и примечания для CurseForge.
 - `BOOSTY-PAGE.md` — описание страницы, уровни поддержки, шаблоны постов.
 - `SCREENSHOTS-PLAN.md` — что именно снимать и где использовать.
+- `ANNOUNCEMENT.md` — готовые тексты анонса для Telegram и VK.
 - `assets/` — промо-обложки (не скриншоты!) для превью страниц:
   - `assets/ledger-banner.png` — обложка Ledger;
   - `assets/farm-assistant-banner.png` — обложка Farm Assistant;
