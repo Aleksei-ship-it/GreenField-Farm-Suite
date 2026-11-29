@@ -2,7 +2,7 @@
 
 Каркас репозитория для **модов и trainers одиночных игр** + вся обвязка под легальную монетизацию в РФ.
 
-> GitHub — это витрина, а не касса. Касса — Boosty: https://boosty.to/greenfield-farm-suite. Modrinth/CurseForge дают охват, заказы как самозанятый — дополнительный доход.
+> GitHub — это витрина, а не касса. Касса — Boosty: https://boosty.to/jopababki03. Modrinth/CurseForge дают охват, заказы как самозанятый — дополнительный доход.
 
 **Репозиторий:** https://github.com/Aleksei-ship-it/GreenField-Farm-Suite  
 **Готовый Release v1.0.0:** https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/tag/v1.0.0
@@ -66,8 +66,9 @@ offline-mods/
 - [x] включить кнопку Sponsor → Boosty в настройках репозитория
 - [x] опубликовать GitHub Release v1.0.0 с тремя архивами
 - [x] подготовить промо-обложки и автоматические игровые захваты экрана
-- [ ] завести страницы на Nexus Mods / CurseForge
-- [ ] создать страницу Boosty и три уровня подписки
+- [x] создать страницу Boosty и три уровня подписки: https://boosty.to/jopababki03
+- [x] завести проекты на CurseForge: Ledger #1838951, Farm Assistant #1838962 (ожидают модерации)
+- [ ] завести страницы на Nexus Mods (нужен логин в браузере)
 - [ ] проверить игровые скриншоты вручную и отобрать лучшие
 
 ## Быстрый старт
