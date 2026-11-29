@@ -10,11 +10,11 @@
 
 Нажмите `L` в игре — поверх экрана появится панель.
 
-![Ledger — финансовый дашборд в игре](../../docs/publishing/assets/screenshots/in-game-ledger-a.png)
+Промо-обложка мода (не игровой скриншот):
 
-![Ledger — график прибыли и цели](../../docs/publishing/assets/screenshots/in-game-ledger-b.png)
+![Ledger — промо-обложка](../../docs/publishing/assets/ledger-banner.png)
 
-Тот же интерфейс в текстовом виде:
+Интерфейс в текстовом виде:
 
 ```
 ┌──────────────────────────────────────────────────────────────────────┐
