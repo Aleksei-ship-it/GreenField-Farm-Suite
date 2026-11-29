@@ -14,6 +14,8 @@
 
 Спокойный помощник фермы: каждое утро коротко говорит дату, погоду, кошелёк и энергию, напоминает про полив и вечером предупреждает, если почти кончилась сила.
 
+![Farm Assistant — Morning Briefing](assets/farm-assistant-banner.png)
+
 ## RU — полное описание
 
 ### Что делает
@@ -34,6 +36,8 @@
 1. Установить SMAPI 4.5.2+.
 2. Распаковать архив в `Stardew Valley/Mods/` — внутри должна получиться папка `stardew-farm-assistant`.
 3. Запустить игру через SMAPI.
+
+Зеркало архива: [GitHub Release v1.0.0](https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/tag/v1.0.0).
 
 ### Настройки
 
@@ -62,6 +66,8 @@
 
 A calm read-only farm assistant: morning briefing, watering reminders, low-energy warning and a `farm.status` console command.
 
+![Farm Assistant — Morning Briefing](assets/farm-assistant-banner.png)
+
 ## EN — full description
 
 ### Features
@@ -82,6 +88,8 @@ Pairs well with **Ledger — Farm Finance Dashboard**.
 1. Install SMAPI 4.5.2+.
 2. Unzip into `Stardew Valley/Mods/` so you get a `stardew-farm-assistant` folder.
 3. Start the game through SMAPI.
+
+Mirror: [GitHub Release v1.0.0](https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/tag/v1.0.0).
 
 ### Configuration
 
