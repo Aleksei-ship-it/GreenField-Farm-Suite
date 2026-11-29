@@ -1,88 +1,79 @@
-# offline-mods
+# GreenField Farm Suite
 
-Каркас репозитория для **модов и trainers одиночных игр** + вся обвязка под легальную монетизацию в РФ.
+Два небольших мода для **Stardew Valley 1.6.x + SMAPI 4.5.2**: финансовый дашборд фермы и спокойный утренний брифинг. Только одиночная игра — без сети, без вмешательства в игровую логику и без обхода античита.
 
-> GitHub — это витрина, а не касса. Касса — Boosty: https://boosty.to/jopababki03. Modrinth/CurseForge дают охват, заказы как самозанятый — дополнительный доход.
+Моды бесплатны и открыты. Добровольная поддержка: [Boosty](https://boosty.to/jopababki03).
 
-**Репозиторий:** https://github.com/Aleksei-ship-it/GreenField-Farm-Suite  
-**Готовый Release v1.0.0:** https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/tag/v1.0.0
+---
 
-## Границы проекта (жёсткие)
+## Ledger — Farm Finance Dashboard
 
-**Можно:**
-- одиночный режим игр без античита;
-- trainers: чтение/запись памяти **своего** процесса;
-- моды через официальные загрузчики и API (Forge, Fabric, BepInEx, SKSE, SMAPI, tModLoader);
-- публикация на GitHub, Modrinth, CurseForge, Nexus Mods;
-- донаты через Boosty, заказы через российские фриланс-биржи, НПД 4%/6%.
+Красивый in-game учёт фермы по клавише `L`. Не «ещё один счётчик денег», а настоящий финансовый дашборд:
 
-**Нельзя:**
-- обход античита — это «нейтрализация средств защиты компьютерной информации», ст. 273 УК РФ;
-- онлайн, мультиплеер, соревновательные режимы;
-- подмена данных, отправляемых на сервер игры;
-- взлом DRM и лицензий.
+- чистая прибыль, а не просто баланс: доходы от продаж минус траты;
+- KPI: последние 14 дней, лучший день, среднее в день, кошелёк;
+- серия прибыльных дней и темп на 28 дней;
+- цели дня и сезона с прогресс-барами;
+- тепловая карта последних 28 дней;
+- разбивка отправленного по почте **по стоимости** товаров, а не по штукам;
+- история хранится в SMAPI save-data и не теряется при обновлении мода;
+- консольная команда `ledger.report [days]` для сводки без открытия интерфейса;
+- английская и русская локализация из коробки.
 
-В `templates/trainer-template` это enforced кодом: без флага `--offline-only` и при обнаружении процесса из стоп-листа запуск блокируется.
+![Ledger — финансовый дашборд в игре](docs/publishing/assets/screenshots/in-game-ledger-a.png)
 
-## Структура
+![Ledger — график прибыли и цели](docs/publishing/assets/screenshots/in-game-ledger-b.png)
 
-```
-offline-mods/
-├─ README.md                          ← вы здесь
-├─ .gitignore
-├─ .github/FUNDING.yml                ← кнопка спонсорства → Boosty
-├─ docs/
-│  ├─ LEGAL-RF.md                     ← ст. 272/273, приговор 2022, границы
-│  ├─ GAME-COMPARISON.md              ← Minecraft vs Stardew vs Terraria: сложность, выплаты, донаты
-│  ├─ MONETIZATION.md                 ← рабочая схема дохода: Boosty + НПД + площадки
-│  ├─ SELF-EMPLOYED-CHECKLIST.md      ← НПД по шагам
-│  ├─ TARGET-GAMES.md                 ← игры-кандидаты с приоритетами
-│  └─ publishing/                     ← RU/EN тексты страниц, Boosty, скриншоты
-├─ mods/
-│  ├─ stardew-ledger/                 ← SMAPI-мод: финансовый дашборд фермы
-│  └─ stardew-farm-assistant/         ← SMAPI-мод: утренний брифинг и напоминания
-├─ releases/
-│  ├─ GreenField-Farm-Suite-1.0.0-ready.zip ← оба мода для теста
-│  ├─ Ledger-Farm-Finance-Dashboard-1.0.0-ready.zip ← отдельный архив для Nexus/CurseForge
-│  └─ Farm-Assistant-Morning-Briefing-1.0.0-ready.zip ← отдельный архив для Nexus/CurseForge
-└─ templates/
-   └─ trainer-template/               ← шаблон trainer-а с offline-only guard
-```
+**Скачать:** [ZIP из Release v1.0.0](https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/download/v1.0.0/Ledger-Farm-Finance-Dashboard-1.0.0-ready.zip) · [Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/56170) · CurseForge #1838951 (ожидает модерации)
 
-## Статус
+---
 
-- [x] каркас репозитория и политика
-- [x] юридический и налоговый меморандум
-- [x] шаблон trainer-а с принудительной проверкой
-- [x] выбрать первую игру — Stardew Valley (см. `docs/GAME-COMPARISON.md`)
-- [x] написать первый мод — `mods/stardew-ledger` (цели, тепловая карта, прибыль по категориям)
-- [x] написать второй мод — `mods/stardew-farm-assistant` (брифинг, напоминания, `farm.status`)
-- [x] собрать готовый Release-архив (см. `releases/GreenField-Farm-Suite-1.0.0-ready.zip`)
-- [x] протестировать оба мода в реальной игре: SMAPI 4.5.2 + Stardew Valley 1.6.15, загружаются 4 мода без ошибок (см. `releases/BUILD-INFO.txt`)
-- [x] подготовить RU/EN тексты, Boosty-страницу и план скриншотов (`docs/publishing/`)
-- [x] подготовить отдельные архивы для Nexus/CurseForge
-- [x] указать Boosty в `FUNDING.yml`
-- [x] загрузить репозиторий на GitHub: https://github.com/Aleksei-ship-it/GreenField-Farm-Suite
-- [x] включить кнопку Sponsor → Boosty в настройках репозитория
-- [x] опубликовать GitHub Release v1.0.0 с тремя архивами
-- [x] подготовить промо-обложки и автоматические игровые захваты экрана
-- [x] создать страницу Boosty и три уровня подписки: https://boosty.to/jopababki03
-- [x] завести проекты на CurseForge: Ledger #1838951, Farm Assistant #1838962 (ожидают модерации)
-- [x] опубликовать оба мода на Nexus Mods: [Ledger #56170](https://www.nexusmods.com/stardewvalley/mods/56170) и [Farm Assistant #56173](https://www.nexusmods.com/stardewvalley/mods/56173), у обоих Donation Points 100%
-- [ ] проверить игровые скриншоты вручную и отобрать лучшие
-- [ ] завершить верификацию Boosty и привязать способ получения платежей (нужно действие автора)
-- [ ] дождаться модерации CurseForge и проверить, что файлы стали доступны
+## Farm Assistant — Morning Briefing
 
-## Быстрый старт
+Read-only помощник фермы, который ничего не меняет в игре — только пишет короткие подсказки в лог SMAPI:
 
-```powershell
-cd templates\trainer-template
-python -m unittest discover -s tests -v
-python -m trainer.cli list --offline-only
-python -m trainer.cli attach --pid 1234 --offline-only
-```
+- утренний брифинг при загрузке дня: дата, погода на завтра, кошелёк, энергия;
+- напоминание полить посевы, если завтра не дождь и не зима;
+- предупреждение о низкой энергии вечером — один раз за день;
+- команда `farm.status` в консоли SMAPI, чтобы вызвать брифинг в любой момент;
+- всё отключается в `config.json`, есть английская и русская локализация.
 
-Моды:
+Промо-обложка мода (не игровой скриншот):
+
+![Farm Assistant — промо-обложка](docs/publishing/assets/farm-assistant-banner.png)
+
+**Скачать:** [ZIP из Release v1.0.0](https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/download/v1.0.0/Farm-Assistant-Morning-Briefing-1.0.0-ready.zip) · [Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/56173) · CurseForge #1838962 (ожидает модерации)
+
+Оба мода сразу: [GreenField-Farm-Suite-1.0.0-ready.zip](https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/download/v1.0.0/GreenField-Farm-Suite-1.0.0-ready.zip).
+
+---
+
+## Установка
+
+1. Установить [SMAPI 4.5.2+](https://smapi.io/) и Stardew Valley 1.6.14+.
+2. Распаковать папку `stardew-ledger` и/или `stardew-farm-assistant` в `Stardew Valley/Mods/`.
+3. Запустить игру через SMAPI. `L` открывает Ledger, `farm.status` показывает брифинг.
+
+## Границы
+
+Только одиночная игра. Моды читают состояние игры и ничего не меняют: не трогают деньги, инвентарь, сохранения и серверную логику. Никаких сетевых вызовов и Harmony-патчей — это проверяется в `tools/verify.py`. Обход античита, онлайн и взлом DRM не поддерживаются.
+
+## Ссылки
+
+- [GitHub Release v1.0.0](https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/tag/v1.0.0)
+- [Nexus: Ledger](https://www.nexusmods.com/stardewvalley/mods/56170) · [Nexus: Farm Assistant](https://www.nexusmods.com/stardewvalley/mods/56173)
+- [Boosty — добровольная поддержка](https://boosty.to/jopababki03)
+- Полные описания: [`mods/stardew-ledger/README.md`](mods/stardew-ledger/README.md), [`mods/stardew-farm-assistant/README.md`](mods/stardew-farm-assistant/README.md)
+- RU/EN тексты для страниц площадок и Boosty: [`docs/publishing/`](docs/publishing/)
+
+## Документация
+
+- [`docs/LEGAL-RF.md`](docs/LEGAL-RF.md) — ст. 272/273 УК РФ, границы легальных модов;
+- [`docs/MONETIZATION.md`](docs/MONETIZATION.md) — Boosty, НПД, площадки;
+- [`docs/SELF-EMPLOYED-CHECKLIST.md`](docs/SELF-EMPLOYED-CHECKLIST.md) — НПД по шагам;
+- [`docs/GAME-COMPARISON.md`](docs/GAME-COMPARISON.md), [`docs/TARGET-GAMES.md`](docs/TARGET-GAMES.md) — выбор игр.
+
+## Разработчикам
 
 ```powershell
 cd mods\stardew-ledger
@@ -92,5 +83,3 @@ dotnet run --project tests/tests.csproj
 cd ..\stardew-farm-assistant
 python tools/verify.py
 ```
-
-Дальше — по `mods/stardew-ledger/README.md`, `mods/stardew-farm-assistant/README.md` и `docs/TARGET-GAMES.md`.
