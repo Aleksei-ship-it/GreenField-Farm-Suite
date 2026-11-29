@@ -1,0 +1,36 @@
+Build: Release 1.0.0 — GreenField Farm Suite
+Target framework: net6.0 (SMAPI mods)
+SMAPI references: official SMAPI 4.5.2 (real installed copy)
+Game references: REAL Stardew Valley 1.6.15 build 24356 assemblies (GOG, C:\hf,\Stardew Valley)
+
+Mods:
+1. Ledger — Farm Finance Dashboard (ID GreenField.Ledger)
+   - daily net chart, KPI cards, profitable streak, 28-day pace
+   - daily/season goals, 28-day heatmap, estimated shipping value by category
+   - EN/RU, console command ledger.report [days]
+2. Farm Assistant — Morning Briefing (ID GreenField.FarmAssistant)
+   - morning briefing, watering reminder, low-energy warning, farm.status command
+   - EN/RU, fully configurable
+
+Checks:
+- tools/verify.py (Ledger): 48 passed, 0 failed
+- C# analytics tests (Ledger): 14 passed, 0 failed
+- tools/verify.py (Farm Assistant): 17 passed, 0 failed
+- Both Release builds: 0 errors, 0 warnings
+
+Runtime verification (real game, 2026-11-26):
+- SMAPI 4.5.2 loaded Stardew Valley 1.6.15 with 4 mods (2 built-in + 2 GreenField).
+- Log contains:
+  "Loaded. Press L in-game to open the dashboard."
+  "Loaded. Type farm.status in the SMAPI console for a farm briefing."
+- No broken references, no skipped mods, no mod exceptions.
+
+Compatibility fix applied earlier:
+- MSBuild CandidateAssemblyFiles was shadowing real game DLLs with compile-only stubs
+  under tools/. Both csproj files now pin AssemblySearchPaths to explicit HintPaths,
+  so every build uses the real game assemblies. SMAPI compatibility check passes.
+
+Installed to:
+- C:\hf,\Stardew Valley\Mods\stardew-ledger
+- C:\hf,\Stardew Valley\Mods\stardew-farm-assistant
+Desktop shortcut: "Stardew Valley - Ledger (SMAPI).lnk" (launch SMAPI exe -> both mods load).
