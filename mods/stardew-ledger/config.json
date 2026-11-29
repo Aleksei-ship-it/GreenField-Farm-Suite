@@ -1,0 +1,12 @@
+{
+  "ToggleKey": "L",
+  "ShowSummaryOnDayStart": true,
+  "DaysToShow": 14,
+  "ShowCategories": true,
+  "Scale": 1.0,
+  "KeepDays": 365,
+  "DailyGoal": 1000,
+  "SeasonGoal": 20000,
+  "ShowGoals": true,
+  "ShowHeatmap": true
+}
