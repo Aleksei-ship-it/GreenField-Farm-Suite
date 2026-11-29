@@ -16,6 +16,8 @@
 
 Не «ещё один счётчик денег»: мод показывает **прибыль**, а не просто баланс кошелька.
 
+![Ledger — Farm Finance Dashboard](assets/ledger-banner.png)
+
 ## RU — полное описание
 
 ### Что показывает
@@ -49,6 +51,8 @@
 2. Распаковать архив в `Stardew Valley/Mods/` — внутри должна получиться папка `stardew-ledger`.
 3. Запустить игру через SMAPI, загрузить сохранение и нажать `L`.
 
+Зеркало архива: [GitHub Release v1.0.0](https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/tag/v1.0.0).
+
 ### Настройки
 
 `config.json` в папке мода: клавиша, окно дней, масштаб, цели дня/сезона, видимость секций, число дней истории.
@@ -67,6 +71,8 @@
 ## EN — short description
 
 A beautiful in-game finance dashboard. Press `L` to see daily net profit, goals, a 28-day heatmap and the value of shipped goods by category.
+
+![Ledger — Farm Finance Dashboard](assets/ledger-banner.png)
 
 ## EN — full description
 
@@ -100,6 +106,8 @@ No network calls. No Harmony patches. Single-player only.
 1. Install SMAPI 4.5.2+.
 2. Unzip into `Stardew Valley/Mods/` so you get a `stardew-ledger` folder.
 3. Start the game through SMAPI, load a save, press `L`.
+
+Mirror: [GitHub Release v1.0.0](https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/tag/v1.0.0).
 
 ### Configuration
 
