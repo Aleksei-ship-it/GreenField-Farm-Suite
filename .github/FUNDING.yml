@@ -1,0 +1,5 @@
+# GitHub не платит за код — это кнопка «поддержать», ведущая на Boosty.
+# Ключа `boosty` в FUNDING.yml нет, поэтому используем `custom`.
+# Страница: https://boosty.to/greenfield-farm-suite (слаг проверен, свободен).
+custom: ["https://boosty.to/greenfield-farm-suite"]
+github: []
