@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; width:1280px; height:720px; overflow:hidden; font-family: Consolas, "Courier New", monospace; }
+  .stage {
+    width:1280px; height:720px; position:relative; overflow:hidden;
+    background: linear-gradient(135deg,#173b2e 0%,#234d3a 45%,#2f5b42 100%);
+    color:#f5efd9;
+  }
+  .stage:after {
+    content:""; position:absolute; inset:0; pointer-events:none;
+    background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+    background-size:32px 32px;
+  }
+  .left { position:absolute; left:70px; top:96px; width:430px; z-index:2; }
+  .eyebrow { font-size:18px; letter-spacing:5px; color:#a9d18e; text-transform:uppercase; }
+  h1 { font-size:72px; line-height:.95; margin:18px 0 10px; letter-spacing:-3px; color:#fff8df; }
+  .sub { font-size:22px; line-height:1.45; color:#d9e8c8; max-width:390px; }
+  .pill { display:inline-block; margin-top:28px; padding:12px 20px; border:2px solid #d8b96a; border-radius:30px; color:#f6d98a; font-size:17px; letter-spacing:1px; }
+  .panel {
+    position:absolute; right:60px; top:72px; width:690px; height:576px; z-index:2;
+    background:rgba(20,39,30,.94); border:3px solid #d8b96a; border-radius:18px;
+    box-shadow:0 24px 60px rgba(0,0,0,.42); padding:22px 26px;
+  }
+  .head { display:flex; justify-content:space-between; align-items:baseline; border-bottom:2px solid #4c6b51; padding-bottom:12px; }
+  .head strong { font-size:26px; color:#f6d98a; letter-spacing:2px; }
+  .head span { font-size:16px; color:#a9d18e; }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:16px 0; }
+  .kpi { background:#1d4332; border:2px solid #3c6a4a; border-radius:10px; padding:10px 8px; text-align:center; }
+  .kpi small { display:block; font-size:11px; color:#a9d18e; margin-bottom:6px; }
+  .kpi b { font-size:18px; color:#fff3cd; }
+  .section { font-size:13px; color:#a9d18e; letter-spacing:2px; margin:14px 0 7px; }
+  .chart { height:150px; background:#152f25; border:2px solid #3c6a4a; border-radius:10px; padding:8px; }
+  svg { width:100%; height:100%; }
+  .goals { display:flex; gap:18px; }
+  .goal { flex:1; font-size:12px; color:#d9e8c8; }
+  .bar { height:13px; background:#0f261d; border:1px solid #4c6b51; border-radius:7px; margin-top:6px; overflow:hidden; }
+  .bar i { display:block; height:100%; background:linear-gradient(90deg,#7fb069,#d8b96a); }
+  .heat { display:grid; grid-template-columns:repeat(28,1fr); gap:3px; margin-top:8px; }
+  .heat i { height:20px; background:#2f5b42; border-radius:2px; }
+  .heat i.on { background:#7fb069; } .heat i.best { background:#d8b96a; }
+  .ship { margin-top:10px; font-size:12px; color:#d9e8c8; }
+  .ship div { margin:4px 0; }
+  .ship span { display:inline-block; height:9px; background:#7fb069; border-radius:5px; vertical-align:middle; margin-right:8px; }
+  .foot { position:absolute; left:0; right:0; bottom:16px; text-align:center; font-size:14px; color:#9dbb8f; letter-spacing:1px; z-index:2; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="left">
+    <div class="eyebrow">GreenField Farm Suite</div>
+    <h1>LEDGER</h1>
+    <div class="sub">Farm finance dashboard. Profit, not just balance.</div>
+    <div class="pill">Press L in game</div>
+  </div>
+  <div class="panel">
+    <div class="head"><strong>LEDGER</strong><span>Spring 12, Year 2</span></div>
+    <div class="kpis">
+      <div class="kpi"><small>LAST 14 DAYS</small><b>12,450g</b></div>
+      <div class="kpi"><small>BEST DAY</small><b>3,210g</b></div>
+      <div class="kpi"><small>AVERAGE / DAY</small><b>889g</b></div>
+      <div class="kpi"><small>WALLET</small><b>48,120g</b></div>
+    </div>
+    <div class="section">DAILY NET</div>
+    <div class="chart">
+      <svg viewBox="0 0 620 130" preserveAspectRatio="none">
+        <line x1="0" y1="110" x2="620" y2="110" stroke="#4c6b51" stroke-width="2"/>
+        <line x1="0" y1="55" x2="620" y2="55" stroke="#4c6b51" stroke-width="1" stroke-dasharray="6 6"/>
+        <polyline points="10,96 70,104 130,72 190,88 250,50 310,66 370,30 430,58 490,22 550,38 610,12" fill="none" stroke="#d8b96a" stroke-width="4"/>
+        <circle cx="610" cy="12" r="6" fill="#fff3cd"/>
+      </svg>
+    </div>
+    <div class="section">GOALS</div>
+    <div class="goals">
+      <div class="goal">Day 1,000g — 45%<div class="bar"><i style="width:45%"></i></div></div>
+      <div class="goal">Season 20,000g — 62%<div class="bar"><i style="width:62%"></i></div></div>
+    </div>
+    <div class="section">LAST 28 DAYS</div>
+    <div class="heat">
+      <i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="best"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="best"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="best"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="best"></i><i></i>
+    </div>
+    <div class="ship">
+      <div>Top value: Crops — 4,200g</div>
+      <div><span style="width:220px"></span>Crops 4,200g</div>
+      <div><span style="width:110px;background:#a9d18e"></span>Artisan 2,100g</div>
+      <div><span style="width:36px;background:#6f9c78"></span>Fish 640g</div>
+    </div>
+  </div>
+  <div class="foot">EN / RU &nbsp;•&nbsp; SMAPI 4.5.2 &nbsp;•&nbsp; Stardew Valley 1.6.15 &nbsp;•&nbsp; Single-player only</div>
+</div>
+</body>
+</html>
