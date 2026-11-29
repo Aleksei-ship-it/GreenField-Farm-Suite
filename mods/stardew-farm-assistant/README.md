@@ -11,6 +11,10 @@
 
 Всё отключается в `config.json`. Есть английская и русская локализация.
 
+Промо-обложка мода (не игровой скриншот):
+
+![Farm Assistant — промо-обложка](../../docs/publishing/assets/farm-assistant-banner.png)
+
 ## Установка
 
 Скопируйте папку `stardew-farm-assistant` в `Stardew Valley/Mods/` и запустите игру через SMAPI.
