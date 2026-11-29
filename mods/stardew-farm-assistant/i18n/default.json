@@ -1,0 +1,20 @@
+{
+  "season.0": "Spring",
+  "season.1": "Summer",
+  "season.2": "Fall",
+  "season.3": "Winter",
+  "weather.sun": "Clear",
+  "weather.rain": "Rain",
+  "weather.storm": "Storm",
+  "weather.snow": "Snow",
+  "weather.wedding": "Wedding",
+  "weather.unknown": "Unknown",
+  "briefing.date": "{0} {1}, Year {2}",
+  "briefing.weather": "Tomorrow: {0}",
+  "briefing.wallet": "Wallet: {0}g",
+  "briefing.energy": "Energy: {0}/{1}",
+  "briefing.water": "Reminder: water your crops today.",
+  "briefing.shipping": "Shipping bin: {0} item stack(s) waiting.",
+  "energy.warning": "Farm Assistant: energy is running low — consider wrapping up soon.",
+  "command.noSave": "Load a save first."
+}
