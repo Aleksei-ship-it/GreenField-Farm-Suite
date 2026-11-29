@@ -1,0 +1,11 @@
+{
+  "Name": "Ledger — Farm Finance Dashboard",
+  "Author": "GreenField",
+  "Version": "1.0.0",
+  "Description": "A beautiful in-game accounting dashboard: daily profit chart, shipping categories, and profitable-day streaks.",
+  "UniqueID": "GreenField.Ledger",
+  "EntryDll": "GreenField.Ledger.dll",
+  "MinimumApiVersion": "4.0.0",
+  "MinimumGameVersion": "1.6.0",
+  "UpdateKeys": []
+}
