@@ -115,6 +115,4 @@ Edit `config.json`: toggle key, day window, scale, daily/season goals, section v
 
 ### Support
 
-The mod is free. If you enjoy it: **https://boosty.to/jopababki03**
-
-Please enable Donation Points for this mod — it helps without costing anything to players.
+The mod is free. If you enjoy it, you can support development voluntarily: **https://boosty.to/jopababki03**. No payment is required to use the mod.

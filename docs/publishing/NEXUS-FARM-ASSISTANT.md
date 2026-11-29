@@ -101,6 +101,4 @@ Edit `config.json` to toggle the briefing, watering reminder, energy threshold a
 
 ### Support
 
-Free mod. If it helps: **https://boosty.to/jopababki03**
-
-Please enable Donation Points for this mod too.
+Free mod. If it helps, you can support development voluntarily: **https://boosty.to/jopababki03**. No payment is required to use the mod.

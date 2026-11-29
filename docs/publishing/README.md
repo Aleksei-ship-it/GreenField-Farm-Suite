@@ -33,11 +33,11 @@ https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/tag/v1.0.0
 ## Статус публикации
 
 - [x] GitHub: репозиторий, Release v1.0.0 с архивами, `FUNDING.yml` и кнопка Sponsor → Boosty.
-- [x] Boosty: страница https://boosty.to/jopababki03 и три уровня подписки (100/300/700 ₽).
+- [x] Boosty: страница https://boosty.to/jopababki03 и три уровня подписки (150/500/1500 ₽) + разовые донаты.
 - [x] CurseForge: проекты #1838951 (Ledger) и #1838962 (Farm Assistant), файлы загружены, ожидают модерации.
-- [x] Nexus: обе страницы опубликованы — Ledger https://www.nexusmods.com/stardewvalley/mods/56170 (ZIP, баннер, 3 изображения), Farm Assistant https://www.nexusmods.com/stardewvalley/mods/56173 (ZIP, баннер, 1 изображение). Donation Points 100% у обоих, AI-раскрытие указано.
-- [ ] Проверить игровые скриншоты вручную и отобрать лучшие.
-- [ ] Анонс в Telegram/VK со скриншотами.
+- [x] Nexus: обе страницы опубликованы — Ledger https://www.nexusmods.com/stardewvalley/mods/56170 (ZIP, 1 обложка), Farm Assistant https://www.nexusmods.com/stardewvalley/mods/56173 (ZIP, 1 обложка). Donation Points 100% у обоих, AI-раскрытие указано.
+- [x] Старые кадры с личной перепиской удалены с GitHub и Nexus; новые игровые скриншоты — только после ручной проверки.
+- [ ] Анонс в Telegram/VK с промо-обложками.
 - [ ] Верификация Boosty и способ вывода платежей (требует действий автора).
 - [ ] CurseForge: дождаться одобрения проектов и проверить синхронизацию файлов.
 
