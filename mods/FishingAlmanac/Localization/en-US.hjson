@@ -1,0 +1,32 @@
+Mods: {
+	"FishingAlmanac": {
+		DisplayName: Fishing Almanac
+
+		Keybinds: {
+			OpenAlmanac.DisplayName: Open almanac [J]
+			BiteWindow.DisplayName: Bite window [G]
+			Postcard.DisplayName: Postcard [P]
+		}
+
+		Configs: {
+			AlmanacConfig: {
+				DisplayName: Fishing Almanac settings
+
+				MaxEntries: {
+					Label: Maximum journal entries
+					Tooltip: How many catches are kept in the almanac. From 8 to 60.
+				}
+
+				TextScale: {
+					Label: Text scale
+					Tooltip: Visual size of the text inside the almanac, from 0.85 to 1.15.
+				}
+
+				CloseWithEscape: {
+					Label: Close with Escape
+					Tooltip: Close the book or postcard with Escape in addition to the button.
+				}
+			}
+		}
+	}
+}
