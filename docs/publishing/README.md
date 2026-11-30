@@ -1,6 +1,6 @@
 # Publishing kit — GreenField Farm Suite
 
-Готовые материалы для публикации трёх модов Stardew Valley и одного офлайн-мода Terraria. Diary опубликован на Nexus Mods; страница CurseForge ожидает одобрения модератором. Fishing Almanac собран и упакован локально, на площадки ещё не загружался.
+Готовые материалы для публикации трёх модов Stardew Valley и одного офлайн-мода Terraria. Diary и Fishing Almanac опубликованы на Nexus Mods; страница CurseForge Diary ожидает одобрения модератором. Fishing Almanac также выложен на GitHub и Boosty.
 
 ## Файлы
 
@@ -42,7 +42,7 @@ https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/download/v1.0.
 Nexus Mods: https://www.nexusmods.com/stardewvalley/mods/56218 (опубликован, 1 файл, 1 изображение).  
 CurseForge: проект #1841334, архив загружен, ожидает модерации.
 
-Архив Fishing Almanac: `releases/Fishing-Almanac-1.0.0-ready.zip`, SHA-256 `FCD2A4E9F6FA950A61D0FACA2AD1431DD52A403F7C90295AC271A1F7CE55C22F`. Внутри — `FishingAlmanac.tmod`, RU/EN README, LICENSE и manifest. Проверено в клиенте GOG Terraria 1.4.6.1 с локальным QA-загрузчиком: интерфейс `J`/`G`/`P`, `Esc`, запись улова через QA-хук `CatchFish` и сохранение после перезапуска; `/almanac 5` проверен прямым вызовом обработчика. Официального tModLoader под 1.4.6 нет, patched-загрузчик не публикуется. Публикация на Nexus/CurseForge — после отдельного решения.
+Архив Fishing Almanac: `releases/Fishing-Almanac-1.0.0-ready.zip`, SHA-256 `FCD2A4E9F6FA950A61D0FACA2AD1431DD52A403F7C90295AC271A1F7CE55C22F`. Внутри — `FishingAlmanac.tmod`, RU/EN README, LICENSE и manifest. Проверено в клиенте GOG Terraria 1.4.6.1 с локальным QA-загрузчиком: интерфейс `J`/`G`/`P`, `Esc`, запись улова через QA-хук `CatchFish` и сохранение после перезапуска; `/almanac 5` проверен прямым вызовом обработчика. Официального tModLoader под 1.4.6 нет, patched-загрузчик не публикуется. Опубликовано: GitHub Release v1.0.0, Nexus https://www.nexusmods.com/terraria/mods/305 (ZIP + 3 игровых скриншота), Boosty https://boosty.to/jopababki03/posts/a6d45da5-f72b-4a2c-bef6-71c8fc9e1210.
 
 ## Статус публикации
 
@@ -51,7 +51,7 @@ CurseForge: проект #1841334, архив загружен, ожидает �
 - [x] CurseForge: проекты #1838951 (Ledger) и #1838962 (Farm Assistant), файлы загружены, ожидают модерации.
 - [x] Nexus: обе страницы опубликованы — Ledger https://www.nexusmods.com/stardewvalley/mods/56170 (ZIP, 1 обложка), Farm Assistant https://www.nexusmods.com/stardewvalley/mods/56173 (ZIP, 1 обложка). Donation Points 100% у обоих, AI-раскрытие указано.
 - [x] Diary: Nexus https://www.nexusmods.com/stardewvalley/mods/56218 опубликован (ZIP 1.0.0, обложка, описание EN + RU, теги, AI-раскрытие). CurseForge #1841334 загружен с описанием EN + RU и ожидает модерации; `UpdateKeys` будут добавлены после live-страницы CurseForge.
-- [x] Fishing Almanac: сборка tModLoader, 182 теста и quality gate (213 проверок) пройдены, ZIP и SHA-256 подготовлены; in-game smoke test выполнен на GOG Terraria 1.4.6.1 с локальным QA-загрузчиком, публикация не выполнялась.
+- [x] Fishing Almanac: сборка tModLoader, 182 теста и quality gate (213 проверок) пройдены; ZIP, исходник и 3 игровых скриншота выложены на GitHub, страница Nexus https://www.nexusmods.com/terraria/mods/305 опубликована (ZIP 1.0.0, 3 изображения, EN/RU, AI-раскрытие), анонс на Boosty https://boosty.to/jopababki03/posts/a6d45da5-f72b-4a2c-bef6-71c8fc9e1210. in-game smoke test выполнен на GOG Terraria 1.4.6.1 с локальным QA-загрузчиком, который не распространяется.
 - [x] Старые кадры с личной перепиской удалены с GitHub и Nexus; новые игровые скриншоты — только после ручной проверки.
 - [ ] Анонс в Telegram/VK с промо-обложками.
 - [ ] Верификация Boosty и способ вывода платежей (требует действий автора).
