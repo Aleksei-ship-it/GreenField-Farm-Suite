@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>Diary.Tests</AssemblyName>
+    <RootNamespace>GreenField.Diary.Tests</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="../src/Core/CategoryMapper.cs" />
+    <Compile Include="../src/Core/SeasonNames.cs" />
+    <Compile Include="../src/Core/DiaryComposer.cs" />
+    <Compile Include="../src/Models/DiaryDay.cs" />
+    <Compile Include="../src/Models/DiarySaveData.cs" />
+  </ItemGroup>
+</Project>
