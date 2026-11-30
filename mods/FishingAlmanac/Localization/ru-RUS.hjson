@@ -1,0 +1,28 @@
+Mods: {
+  "FishingAlmanac": {
+    DisplayName: "Альманах рыбалки"
+    Keybinds: {
+      OpenAlmanac: { DisplayName: "Открыть альманах [J]" }
+      BiteWindow: { DisplayName: "Окно клёва [G]" }
+      Postcard: { DisplayName: "Открытка [P]" }
+    }
+    Configs: {
+      AlmanacConfig: {
+        DisplayName: "Настройки альманаха рыбалки"
+        MaxEntries: {
+          Label: "Максимум уловов в журнале"
+          Tooltip: "Сколько уловов хранит альманах. От 8 до 60."
+        }
+        TextScale: {
+          Label: "Масштаб текста"
+          Tooltip: "Визуальный размер текста внутри альманаха, от 0,85 до 1,15."
+        }
+        CloseWithEscape: {
+          Label: "Закрывать по Escape"
+          Tooltip: "Закрывать книгу и открытку клавишей Escape помимо кнопки."
+        }
+      }
+    }
+  }
+}
+
