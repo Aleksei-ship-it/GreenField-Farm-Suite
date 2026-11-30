@@ -1,0 +1,5 @@
+displayName = Fishing Almanac
+author = GreenField
+version = 1.0
+side = Client
+homepage = https://github.com/Aleksei-ship-it/GreenField-Farm-Suite
