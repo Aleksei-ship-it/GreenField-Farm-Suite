@@ -1,0 +1,11 @@
+{
+  "Name": "Diary — Your Farm, Day by Day",
+  "Author": "GreenField",
+  "Version": "1.0.0",
+  "Description": "A cozy in-game journal that turns every farm day into a short story you can reread and share as a postcard.",
+  "UniqueID": "GreenField.Diary",
+  "EntryDll": "GreenField.Diary.dll",
+  "MinimumApiVersion": "4.0.0",
+  "MinimumGameVersion": "1.6.0",
+  "UpdateKeys": []
+}
