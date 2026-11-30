@@ -70,7 +70,7 @@ Read-only помощник фермы, который ничего не меня
 
 ## Fishing Almanac — Альманах рыбалки
 
-Отдельный уютный read-only альманах для **tModLoader v2026.09.3.1 (ветка Terraria 1.4.5)**; в игре проверен на GOG **Terraria 1.4.6.1**. Исходник, ZIP и скриншоты — на GitHub, анонс — на Boosty; страница Nexus создана черновиком, публикация приостановлена из-за Cloudflare-челленджа:
+Отдельный уютный read-only альманах для **tModLoader v2026.09.3.1 (ветка Terraria 1.4.5)**; в игре проверен на GOG **Terraria 1.4.6.1**. Опубликован на GitHub, Nexus Mods и Boosty:
 
 - `J` открывает книгу условий: погода, луна, время, место, наживка, сила рыбалки;
 - `G` показывает прогноз «окна клёва» на ближайшие часы;
@@ -90,7 +90,7 @@ Read-only помощник фермы, который ничего не меня
 
 **Архив:** [`releases/Fishing-Almanac-1.0.0-ready.zip`](https://github.com/Aleksei-ship-it/GreenField-Farm-Suite/releases/download/v1.0.0/Fishing-Almanac-1.0.0-ready.zip), SHA-256 `FCD2A4E9F6FA950A61D0FACA2AD1431DD52A403F7C90295AC271A1F7CE55C22F`. Проверено в реальном клиенте GOG Terraria 1.4.6.1: мод загружается, `J`/`G`/`P` открывают книгу, прогноз и открытку, `Esc` закрывает интерфейс; улов через QA-хук `CatchFish` записывается и сохраняется в `.tplr` после перезапуска, обработчик `/almanac 5` возвращает отчёт (ввод команды в чат в авто-прогоне не подтверждён). Официального tModLoader под 1.4.6 ещё нет; QA-патч загрузчика не распространяется. Если клавиши не назначены, задайте `J`/`G`/`P` в Settings → Control Panel.
 
-Площадки: [GitHub](https://github.com/Aleksei-ship-it/GreenField-Farm-Suite) · [Nexus — черновик #305](https://www.nexusmods.com/games/terraria/mods/305) · [Boosty — анонс](https://boosty.to/jopababki03).
+Площадки: [GitHub](https://github.com/Aleksei-ship-it/GreenField-Farm-Suite) · [Nexus #305](https://www.nexusmods.com/terraria/mods/305) · [Boosty — анонс](https://boosty.to/jopababki03/posts/a6d45da5-f72b-4a2c-bef6-71c8fc9e1210).
 
 ---
 
