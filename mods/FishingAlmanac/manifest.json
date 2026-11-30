@@ -1,0 +1,22 @@
+{
+  "id": "FishingAlmanac",
+  "displayName": "Fishing Almanac / Альманах рыбалки",
+  "version": "1.0",
+  "game": "Terraria 1.4.5 branch (QA: GOG 1.4.6.1)",
+  "loader": "tModLoader v2026.09.3.1",
+  "side": "Client",
+  "offline": true,
+  "network": false,
+  "harmony": false,
+  "autoCatch": false,
+  "readOnlyGameState": true,
+  "locales": ["en-US", "ru-RUS"],
+  "keys": {
+    "book": "J",
+    "forecast": "G",
+    "postcard": "P"
+  },
+  "command": "/almanac [1-20]",
+  "support": "https://boosty.to/jopababki03"
+}
+
