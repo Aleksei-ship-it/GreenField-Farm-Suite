@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Build with a tModLoader 1.4.4 installation (v2026.09.3.1 or newer).
+    Set TML_DIR to the folder that contains tModLoader.dll and tMLMod.targets.
+    Example: $env:TML_DIR='C:\Program Files (x86)\Steam\steamapps\common\tModLoader'
+  -->
+  <PropertyGroup>
+    <TML_DIR Condition="'$(TML_DIR)' == ''">C:\Users\user1\AppData\Local\Temp\opencode\tml\tml</TML_DIR>
+  </PropertyGroup>
+
+  <Import Project="$(TML_DIR)\tMLMod.targets" Condition="Exists('$(TML_DIR)\tMLMod.targets')" />
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- tModLoader requires the assembly name to equal the mod folder / .tmod name. -->
+    <AssemblyName>FishingAlmanac</AssemblyName>
+    <RootNamespace>FishingAlmanac</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="src/**/*.cs" />
+  </ItemGroup>
+
+  <!-- tModLoader packages every file in this folder. Test runs create tests/bin and
+       tests/obj; remove them before packaging so no test binaries enter the .tmod. -->
+  <Target Name="CleanTestBuildArtifacts" BeforeTargets="BuildMod">
+    <RemoveDir Directories="$(MSBuildProjectDirectory)\tests\bin;$(MSBuildProjectDirectory)\tests\obj" />
+  </Target>
+</Project>
+
