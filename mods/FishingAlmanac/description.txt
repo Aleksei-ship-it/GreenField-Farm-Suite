@@ -1,0 +1,8 @@
+Fishing Almanac is a quiet, read-only journal for Terraria.
+Press J for the almanac of current conditions, G for the bite-window forecast, and P for a postcard you can screenshot. Every catch is stored locally with the weather, moon phase, time of day and place where it happened.
+
+Альманах рыбалки — тихий журнал для Terraria, который ничего не меняет в игре.
+Клавиша J открывает книгу условий, G — окно клёва, P — открытку для скриншота. Каждый улов сохраняется локально вместе с погодой, фазой луны, временем суток и местом.
+
+Single player only. No network, no cheats, no changes to loot, weather, fishing power or the world.
+Только одиночная игра. Без сети, читов и вмешательства в лут, погоду, силу рыбалки или мир.
