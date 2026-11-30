@@ -1,0 +1,9 @@
+{
+  "ToggleKey": "K",
+  "PostcardKey": "P",
+  "DaysToShow": 14,
+  "KeepDays": 365,
+  "Scale": 1.0,
+  "ShowEnergy": true,
+  "ShowShipments": true
+}
