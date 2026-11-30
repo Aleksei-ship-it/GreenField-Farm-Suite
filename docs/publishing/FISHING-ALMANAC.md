@@ -1,8 +1,8 @@
 # Fishing Almanac — publishing kit / комплект публикации
 
-Status / статус: **built, packaged and smoke-tested in a real client (GOG Terraria 1.4.6.1 with a local QA tModLoader patch)**. Source, ZIP and screenshots are on GitHub; the Boosty announcement is published. The Nexus page is a draft (`https://www.nexusmods.com/games/terraria/mods/305`) — publishing is paused because Nexus returned a Cloudflare 403 challenge, which is not being bypassed. Official tModLoader support for 1.4.6 is still pending; the patched loader was never distributed.
+Status / статус: **published on GitHub, Nexus Mods and Boosty** after a real-client smoke test (GOG Terraria 1.4.6.1 with a local QA tModLoader patch). Official tModLoader support for 1.4.6 is still pending; the patched loader was never distributed.
 
-Статус: **собран, упакован и проверен в реальном клиенте (GOG Terraria 1.4.6.1 с локальным QA-патчем tModLoader)**. Исходник, ZIP и скриншоты выложены на GitHub, анонс — на Boosty. Страница Nexus создана как черновик (`https://www.nexusmods.com/games/terraria/mods/305`); публикация приостановлена из-за Cloudflare 403, который не обходится. Официальной поддержки 1.4.6 в tModLoader пока нет; пропатченный загрузчик не распространялся.
+Статус: **опубликован на GitHub, Nexus Mods и Boosty** после проверки в реальном клиенте (GOG Terraria 1.4.6.1 с локальным QA-патчем tModLoader). Официальной поддержки 1.4.6 в tModLoader пока нет; пропатченный загрузчик не распространялся.
 
 ## Artifact / артефакт
 
@@ -13,7 +13,8 @@ Status / статус: **built, packaged and smoke-tested in a real client (GOG 
 - Side: `Client`; single player only / только одиночная игра
 - Price: free and open source / бесплатно и открыто
 - GitHub: https://github.com/Aleksei-ship-it/GreenField-Farm-Suite
-- Nexus draft / черновик: https://www.nexusmods.com/games/terraria/mods/305
+- Nexus: https://www.nexusmods.com/terraria/mods/305 (1 ZIP, 3 in-game images, EN/RU, AI disclosure, virus scan Safe to use)
+- Boosty post / анонс: https://boosty.to/jopababki03/posts/a6d45da5-f72b-4a2c-bef6-71c8fc9e1210
 - Support / поддержка: https://boosty.to/jopababki03
 
 ## In-game screenshots / игровые скриншоты
